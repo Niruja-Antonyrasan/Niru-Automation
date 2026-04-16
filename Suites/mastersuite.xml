@@ -1,0 +1,7 @@
+<suite name="Master Suite">
+    <suite-files>
+        <suite-file path="Suites/Department_testng.xml"/>
+        <suite-file path="Suites/Home_testng.xml"/>
+        <suite-file path="Suites/Login_testng.xml"/>
+    </suite-files>
+</suite>

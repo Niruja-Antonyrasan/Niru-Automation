@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Home Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Home Test(failed)">
+    <classes>
+      <class name="TestCases.TC_HomePage">
+        <methods>
+          <include name="TC_QR_bn002"/>
+          <include name="TC_signin_bn001"/>
+          <include name="teardown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- TestCases.TC_HomePage -->
+    </classes>
+  </test> <!-- Home Test(failed) -->
+</suite> <!-- Failed suite [Home Suite] -->

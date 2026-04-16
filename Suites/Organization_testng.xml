@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Organization Suite">
+  <test thread-count="5" name="Organization Test">
+    <classes>
+      <class name="TestCases.Organization_Testcase"/>
+    </classes>
+  </test> <!-- Organization Test -->
+</suite> <!-- Organization Suite -->
